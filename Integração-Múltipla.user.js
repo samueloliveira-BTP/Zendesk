@@ -12,8 +12,8 @@
 // @grant        GM_xmlhttpRequest
 // @connect      plataforma.sejaamigo.com.br
 // @connect      api.macvendors.com
-// @updateURL    https://github.com/samueloliveira-BTP/Zendesk/raw/refs/heads/main/Integra%C3%A7%C3%A3o-M%C3%BAltipla.user.js
-// @downloadURL  https://github.com/samueloliveira-BTP/Zendesk/raw/refs/heads/main/Integra%C3%A7%C3%A3o-M%C3%BAltipla.user.js
+// @updateURL    https://github.com/samueloliveira-BTP/Zendesk/blob/main/Integra%C3%A7%C3%A3o-M%C3%BAltipla.user.js
+// @downloadURL  https://github.com/samueloliveira-BTP/Zendesk/blob/main/Integra%C3%A7%C3%A3o-M%C3%BAltipla.user.js
 // ==/UserScript==
 
 (function() {
